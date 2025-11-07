@@ -1,0 +1,298 @@
+/* ==========================================================
+   🔹 STYLE GLOBAL
+   ========================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+/* ==========================================================
+   🔹 NAVBAR
+   ========================================================== */
+.navbar {
+    width: 100%;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-btn {
+    background-color: #7a2cf7;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #5819bf;
+    transform: scale(1.05);
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.3rem;
+    margin-left: 10px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #7a2cf7;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   🔹 CALCULATRICE
+   ========================================================== */
+.calculator {
+    width: 100%;
+    max-width: 340px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    background-color: #333;
+    overflow: hidden;
+    margin: 150px auto 50px; /* espace suffisant sous navbar */
+    transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+    transform: translateY(-2px);
+}
+
+.display {
+    background-color: #222;
+    color: white;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 25px 20px;
+    word-wrap: break-word;
+    word-break: break-all;
+    min-height: 80px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 20px;
+    border: 1px solid #444;
+    background-color: #505050;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #666;
+}
+
+button:active {
+    background-color: #777;
+}
+
+.operator {
+    background-color: #7a2cf7;
+}
+
+.operator:hover {
+    background-color: #8644f8;
+}
+
+.equals {
+    grid-row: span 2;
+    background-color: #43a047;
+}
+
+.equals:hover {
+    background-color: #4caf50;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+/* ==========================================================
+   🔹 FOOTER
+   ========================================================== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #7a2cf7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================
+   📱 RESPONSIVE DESIGN OPTIMISÉ
+   ========================================================== */
+
+/* --- Tablettes (≤ 1024px) --- */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .contact-btn {
+        padding: 7px 14px;
+        font-size: 0.95rem;
+    }
+
+    .social-icons a {
+        font-size: 1.2rem;
+    }
+
+    .calculator {
+        max-width: 340px;
+        margin-top: 140px;
+    }
+
+    .display {
+        font-size: 2.2rem;
+    }
+}
+
+/* --- Mobiles moyens (≤ 768px) --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 10px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 10px;
+    }
+
+    .contact-btn {
+        width: 80%;
+        font-size: 1rem;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .calculator {
+        margin-top: 180px; /* espace suffisant */
+        width: 90%;
+        max-width: 300px;  /* réduit légèrement la taille */
+    }
+
+    .display {
+        font-size: 1.9rem;
+        padding: 18px 12px;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 14px;
+    }
+
+    footer {
+        font-size: 0.85rem;
+    }
+}
+
+/* --- Petits mobiles (≤ 480px) --- */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+        text-align: center;
+        width: 100%;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .contact-btn {
+        width: 75%;
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .social-icons a {
+        font-size: 1rem;
+        margin: 0 6px;
+    }
+
+    .calculator {
+        width: 95%;
+        max-width: 280px;  /* réduit encore pour tenir sous navbar */
+        margin-top: 200px;  /* espace suffisant */
+    }
+
+    .display {
+        font-size: 1.7rem;
+        padding: 15px 10px;
+    }
+
+    button {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    footer {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+}
